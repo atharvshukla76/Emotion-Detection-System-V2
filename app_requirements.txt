@@ -1,0 +1,49 @@
+# ==============================================================================
+# Quadra Multimodal Emotion & Stress Counselor — Application Dependencies
+# Supports: recommendation_engine.ipynb + FastAPI + WebSocket UI Backend
+#
+# Quick Setup:
+#   python -m venv .venv
+#   .venv\Scripts\activate
+#   pip install -r app_requirements.txt
+#   copy .env.example .env
+# ==============================================================================
+
+# Core Deep Learning & Transformers (CPU-friendly)
+torch>=2.1.0
+torchaudio>=2.1.0
+torchvision>=0.16.0
+transformers>=4.40.0
+huggingface_hub>=0.24.0
+safetensors>=0.4.0
+
+# Signal Processing, Vision, Audio & Analytics
+numpy>=1.26.0
+scipy>=1.10.0
+librosa>=0.10.0
+opencv-python>=4.9.0
+soundfile>=0.12.0
+sounddevice>=0.4.6
+pandas>=2.2.0
+matplotlib>=3.8.0
+scikit-learn>=1.5.0
+
+# FastAPI Backend & Realtime UI Streaming
+fastapi>=0.115.0
+uvicorn[standard]>=0.30.0
+pydantic>=2.6.0
+python-multipart>=0.0.9
+websockets>=12.0
+
+# HTTP Client, Auth, Environment & Testing
+httpx>=0.27.0
+bcrypt>=4.1.0
+PyJWT>=2.8.0
+python-dotenv>=1.0.0
+pytest>=8.0.0
+imageio-ffmpeg>=0.5.1
+
+# Optional Online Spotify & Google Calendar Integrations
+spotipy>=2.24.0
+google-api-python-client>=2.130.0
+google-auth-oauthlib>=1.2.0

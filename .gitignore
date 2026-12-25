@@ -1,0 +1,62 @@
+# ==============================================================================
+# Git Ignore Rules — Quadra Multimodal Emotion & Mental Wellness System V2
+# Protects secrets, local runtime DB, Python venv, datasets (~7.9 GB), & PDFs
+# ==============================================================================
+
+# Secrets & local OAuth tokens (NEVER commit .env to GitHub)
+.env
+.env.local
+.env.*.local
+!.env.example
+credentials.json
+calendar_token.json
+
+# Local runtime SQLite user database (auto-created per machine)
+counselor_memory.db
+counselor_memory.db-wal
+counselor_memory.db-shm
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+
+# Python virtual environments & caches
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+.pytest_cache/
+*.log
+
+# Raw & Preprocessed Datasets + Large Dataset Manifests (~7.9 GB)
+datasets/
+preprocessed_data/
+mmsd_raw_data/
+RAVDESS Speech Audio/
+FER2013/
+GoEmotions/
+data_analysis/
+*_cleaning_analysis.json
+*_corrected_manifest.json
+*_clean_manifest.csv
+*_verification.json
+
+# Project PDFs & Conference Paper Drafts (excluded per repo policy)
+BTech_Project_Synopsis_Emotion_Detection_V2.pdf
+Emotion_Detection_System_V2_Progress_Report.pdf
+RAMA_2026_Full_Paper_Preview.pdf
+RAMA_2026_Paper_Abstract.pdf
+RAMA_2026_Paper_Abstract.docx
+RAMA_2026_Overleaf/
+RAMA_2026_Overleaf.zip
+*.pdf
+
+# IDE / OS noise
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
